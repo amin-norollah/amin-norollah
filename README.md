@@ -39,6 +39,31 @@ I have led technical teams and designed production-grade systems across fintech,
 - Scalable system design  
 - Code review & mentorship culture  
 
+## Featured Open Source Projects
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[PAT-Noxim](https://github.com/amin-norollah/PAT-Noxim)**: Cycle-Accurate Network-on-Chip (NoC) simulator.
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[RTHS](https://github.com/amin-norollah/RTHS)**: Real-Time Hardware Sorter using a multi-dimensional sorting algorithm.
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[SAFAS](https://github.com/amin-norollah/SAFAS)**: FPGA-based secure hardware scheduler for accelerating task scheduling in multi-core systems.
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[CSite Backend (.NET 6)](https://github.com/amin-norollah/CSite_Backend_dotNet6)**: Production-style .NET 6 backend showcasing modern architecture and clean design.
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[JS-code](https://github.com/amin-norollah/JS-code)**: Collection of open-source JavaScript projects and reusable utilities.
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Fullstack Monorepo Starter](https://github.com/amin-norollah/fullstack-monorepo-starter)**: Ready-to-use full-stack template with NestJS, Angular, Prisma, Redis, and PostgreSQL.
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[CSite Angular](https://github.com/amin-norollah/CSite_angular)**: Sample Angular frontend project integrated with backend APIs.
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[ProtoUserManager](https://github.com/amin-norollah/ProtoUserManager)**: gRPC-based user management service using Protocol Buffers.
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[DiskWiper](https://github.com/amin-norollah/DiskWiper)**: Zero-dependency Rust application for securely wiping deleted-file remnants on Windows.
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[EscPosInspector](https://github.com/amin-norollah/EscPosInspector)**: Browser-based ESC/POS debugger and thermal printer emulator for receipt preview and command analysis.
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Auto Release Notes](https://github.com/amin-norollah/auto-release-notes)**: Automatically generate release notes from Git commits with zero manual effort.
+
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Sarven Excel Generator](https://github.com/amin-norollah/sarvenExcelGenerator2)**: Windows application for generating employee timesheets in Excel for HR teams.
 
 ## Connect With Me
 
