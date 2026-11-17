@@ -41,6 +41,8 @@ I have led technical teams and designed production-grade systems across fintech,
 
 ## Featured Open Source Projects
 
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Tessera](https://github.com/amin-norollah/Tessera)**: Cycle-accurate Network-on-Chip simulator in Rust, the successor to PAT-Noxim, with deterministic replay and power/thermal models.
+
 ![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[PAT-Noxim](https://github.com/amin-norollah/PAT-Noxim)**: Cycle-Accurate Network-on-Chip (NoC) simulator.
 
 ![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[RTHS](https://github.com/amin-norollah/RTHS)**: Real-Time Hardware Sorter using a multi-dimensional sorting algorithm.
