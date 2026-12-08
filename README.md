@@ -39,9 +39,18 @@ I have led technical teams and designed production-grade systems across fintech,
 - Scalable system design  
 - Code review & mentorship culture  
 
+## toyfox: my studio
+
+I build and publish my own apps at **[toyfox](https://toyfox.app/en/)**, a small studio in Stockholm:
+
+- **[civilDesk](https://toyfox.app/en/apps/civildesk/)**: more than 45 offline calculators for civil and electrical engineers, with animated 3D models and building code checks. [Use it in your browser](https://civildesk.toyfox.app/en/) or [get it on Google Play](https://play.google.com/store/apps/details?id=com.civildesk.app).
+- **[ladderGo](https://toyfox.app/en/apps/laddergo/)**: seven board and party games in one free app, offline against bots or online with real people. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.laddergo).
+- **[Free tools](https://toyfox.app/en/tools/)**: browser tools that run on your device, among them the [ESC/POS receipt viewer](https://toyfox.app/en/tools/escpos-inspector/) and the [timesheet generator](https://toyfox.app/en/tools/timesheet-generator/).
+- **[Blog](https://toyfox.app/en/blog/)**: what we learn while building them.
+
 ## Featured Open Source Projects
 
-![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Tessera](https://github.com/amin-norollah/Tessera)**: Cycle-accurate Network-on-Chip simulator in Rust, the successor to PAT-Noxim, with deterministic replay and power/thermal models.
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Tessera](https://github.com/amin-norollah/Tessera)**: Cycle-accurate Network-on-Chip simulator in Rust, the successor to PAT-Noxim, with deterministic replay and power/thermal models. [Project page](https://toyfox.app/en/apps/tessera/).
 
 ![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[PAT-Noxim](https://github.com/amin-norollah/PAT-Noxim)**: Cycle-Accurate Network-on-Chip (NoC) simulator.
 
@@ -51,7 +60,7 @@ I have led technical teams and designed production-grade systems across fintech,
 
 ![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Fullstack Monorepo Starter](https://github.com/amin-norollah/fullstack-monorepo-starter)**: Ready-to-use full-stack template with NestJS, Angular, Prisma, Redis, and PostgreSQL.
 
-![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[EscPosInspector](https://github.com/amin-norollah/EscPosInspector)**: Browser-based ESC/POS debugger and thermal printer emulator for receipt preview and command analysis.
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[EscPosInspector](https://github.com/amin-norollah/EscPosInspector)**: Browser-based ESC/POS debugger and thermal printer emulator for receipt preview and command analysis. [Try it online](https://toyfox.app/en/tools/escpos-inspector/).
 
 ![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Auto Release Notes](https://github.com/amin-norollah/auto-release-notes)**: Automatically generate release notes from Git commits with zero manual effort.
 
@@ -65,10 +74,11 @@ I have led technical teams and designed production-grade systems across fintech,
 
 ![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[DiskWiper](https://github.com/amin-norollah/DiskWiper)**: Zero-dependency Rust application for securely wiping deleted-file remnants on Windows.
 
-![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Sarven Excel Generator](https://github.com/amin-norollah/sarvenExcelGenerator2)**: Windows application for generating employee timesheets in Excel for HR teams.
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Sarven Excel Generator](https://github.com/amin-norollah/sarvenExcelGenerator2)**: Windows application for generating employee timesheets in Excel for HR teams. [Online version](https://toyfox.app/en/tools/timesheet-generator/).
 
 ## Connect With Me
 
 - Website: https://norollah.com  
+- Studio: https://toyfox.app  
 - LinkedIn: https://linkedin.com/in/amin-norollah  
 - Google Scholar: https://scholar.google.com/citations?user=EN94mywAAAAJ&hl=en  
