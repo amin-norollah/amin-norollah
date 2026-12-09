@@ -52,6 +52,8 @@ I build and publish my own apps at **[toyfox](https://toyfox.app/en/)**, a small
 
 ![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Tessera](https://github.com/amin-norollah/Tessera)**: Cycle-accurate Network-on-Chip simulator in Rust, the successor to PAT-Noxim, with deterministic replay and power/thermal models. [Project page](https://toyfox.app/en/apps/tessera/).
 
+![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[Land of Fortune](https://github.com/amin-norollah/land-of-fortune)**: Multiplayer empire-building strategy game for Telegram, with a NestJS, PostgreSQL, Redis and Protocol Buffers game server and an [Angular client](https://github.com/amin-norollah/land-of-fortune-web). Its successor is [Kinhold](https://toyfox.app/en/apps/kinhold/).
+
 ![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[PAT-Noxim](https://github.com/amin-norollah/PAT-Noxim)**: Cycle-Accurate Network-on-Chip (NoC) simulator.
 
 ![GitHub](https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white) **[RTHS](https://github.com/amin-norollah/RTHS)**: Real-Time Hardware Sorter using a multi-dimensional sorting algorithm.
